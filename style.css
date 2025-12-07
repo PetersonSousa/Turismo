@@ -1,0 +1,165 @@
+/* RESET + BASE ------------------------------------------ */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #F5F4F0;
+  font-family: "Alice", serif;
+  line-height: 150%;
+  color: #222;
+  margin: 40px 20px;
+}
+
+/* CONTAINER --------------------------------------------- */
+#page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+/* IMAGENS ------------------------------------------------ */
+img {
+  border-radius: 28px;
+  width: 100%;
+  height: auto;
+}
+
+.section-img {
+  height: 375px;
+  object-fit: cover;
+  margin-top: 44px;
+}
+
+/* TIPOGRAFIA -------------------------------------------- */
+.section-title {
+  color: #E1624F;
+  margin: 64px 0 24px;
+  font-size: 16px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+h1 {
+  font-size: 42px;
+  line-height: 140%;
+  font-weight: bold;
+}
+
+h2 {
+  font-size: 28px;
+  margin-bottom: 8px;
+  line-height: 140%;
+}
+
+h3 {
+  font-size: 22px;
+  margin: 16px 0 8px;
+}
+
+/* PARÁGRAFOS -------------------------------------------- */
+p {
+  margin-bottom: 16px;
+}
+
+.subtitle {
+  font-size: 16px;
+  line-height: 22px;
+  font-style: italic;
+  text-align: center;
+  margin-top: 24px;
+  color: #333;
+}
+
+.lastp {
+  font-style: italic;
+}
+
+/* LISTAS ------------------------------------------------- */
+ul {
+  padding-left: 34px;
+  margin-bottom: 32px;
+}
+
+ul li::marker {
+  color: #E1624F;
+  font-size: 18px;
+}
+
+/* LINKS COLORIDOS (IGUAL AO FIGMA) ---------------------- */
+a {
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Não muda cor após clicar */
+a:visited {
+  color: currentColor;
+}
+
+/* Cores individuais */
+.link-historia {
+  color: #2155CD; /* Azul */
+}
+
+.link-casais {
+  color: #6A1B9A; /* Roxo */
+}
+
+.link-familias {
+  color: #D81B60; /* Rosa */
+}
+
+.link-orcamento {
+  color: #E65100; /* Laranja */
+}
+
+/* Hover suave */
+a:hover {
+  opacity: 0.75;
+}
+
+/* Remove alteração no clique */
+a:active {
+  color: currentColor;
+}
+
+/* DIVISOR ------------------------------------------------ */
+.divider {
+  width: 100%;
+  height: 1px;
+  margin: 36px 0;
+  background-color: #d9d9d9;
+}
+
+/* FOOTER ------------------------------------------------- */
+footer {
+  text-align: center;
+  padding: 24px 0;
+  color: #555;
+  font-size: 14px;
+}
+
+footer img {
+  vertical-align: middle;
+  width: 20px;
+}
+
+/* RESPONSIVIDADE ---------------------------------------- */
+@media (max-width: 768px) {
+  body {
+    margin: 20px 10px;
+  }
+
+  h1 {
+    font-size: 32px;
+  }
+
+  #page {
+    padding: 20px;
+  }
+}
